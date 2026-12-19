@@ -1,0 +1,10 @@
+*.exe
+*.zip
+*.test
+*.dat
+*.ics
+.env*
+client_secret*.json
+credentials*.json
+token*.json
+feeds.txt
